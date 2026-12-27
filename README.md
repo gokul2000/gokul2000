@@ -1,8 +1,9 @@
-- 👋 Hi, I’m @gokul2000
-- 👀 I’m interested in Coding
-- 🌱 I’m currently learning Spring 
-- 📫 Reach me via mail ID ngokulnarayanan@gmail.com
-<!---
-gokul2000/gokul2000 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Hi, I'm Gokul
+
+I'm a Java Full Stack Developer in Chennai, India. I work as a Senior Software Engineer at LTM (formerly LTIMindtree) and have 4+ years of experience building enterprise applications for banking, freight rail and vehicle rental clients.
+
+**I work with:** Java, Spring Boot, Spring Cloud, Spring Batch, Angular, PostgreSQL, MongoDB, SQL Server, Jenkins
+
+- Portfolio: https://portfolio.gokulnaryanan.com
+- LinkedIn: https://www.linkedin.com/in/gokul-n-a8181b174/
+- Email: ngokulnarayanan@gmail.com
